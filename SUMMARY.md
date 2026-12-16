@@ -554,6 +554,7 @@
       * [iPad Check](platform-docs/synthetic-monitoring-overview/explore-the-platform/check-types/ipad-check.md)
       * [iPhone Check](platform-docs/synthetic-monitoring-overview/explore-the-platform/check-types/iphone-check.md)
       * [Ping Check](platform-docs/synthetic-monitoring-overview/explore-the-platform/check-types/ping-check.md)
+      * [Playwright Check](platform-docs/synthetic-monitoring-overview/explore-the-platform/check-types/playwright-check.md)
       * [Port Check](platform-docs/synthetic-monitoring-overview/explore-the-platform/check-types/port-check.md)
       * [Postman Check](platform-docs/synthetic-monitoring-overview/explore-the-platform/check-types/postman-check.md)
       * [Response Time Check](platform-docs/synthetic-monitoring-overview/explore-the-platform/check-types/response-time-check.md)
