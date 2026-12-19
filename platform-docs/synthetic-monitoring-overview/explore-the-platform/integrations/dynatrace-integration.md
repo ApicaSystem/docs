@@ -10,8 +10,6 @@ When Dynatrace integration has been enabled for a check, the check details view 
 
 The Dynatrace integration is configured by enabling Dynatrace in the application and checking the “**Enable Dynatrace PurePath**” option in the Edit Check menu.
 
-
-
 When this **Dynatrace PurePath** option is enabled, a request header is added (overriding any existing header).
 
 Checks can then access the `X-dynaTrace` response header containing the `PurePathID`.
@@ -30,8 +28,6 @@ Dynatrace responds with a response header containing the PurePathID:
 
 ### Check Result Example <a href="#dynatraceintegration-checkresultexample" id="dynatraceintegration-checkresultexample"></a>
 
-
-
 ### Dynatrace PurePath <a href="#dynatraceintegration-dynatracepurepath" id="dynatraceintegration-dynatracepurepath"></a>
 
-More information: [PurePath Explained](https://www.dynatrace.com/support/doc/appmon/getting-started/purepath-explained/) at Dynatrace Community.
+More information: [PurePath Explained](https://community.dynatrace.com/t/understand-how-purepath-works-and-its-impact-on-application-performance/41363) at Dynatrace Community.
